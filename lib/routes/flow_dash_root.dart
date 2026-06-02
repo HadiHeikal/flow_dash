@@ -7,6 +7,7 @@ class FlowDashRoot extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       initialRoute: 'home_view',
       routes: {
         'home_view' : (context) => HomeView(),
